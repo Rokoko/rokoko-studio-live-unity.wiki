@@ -7,7 +7,8 @@ This plugin let's you stream animation data from Rokoko Studio into Unity to pre
 ---
 
 ## Requirements
-The minimum officially supported version of Unity is 2018.4.x LTS. Although it hasn't been tested for earlier versions, we except that all core scripts should work as we use pure C#, but not the UI functionallity.
+- The minimum officially supported version of Unity is 2018.4.x LTS. Although it hasn't been tested for earlier versions, we except that all core scripts should work as we use pure C#, but not the UI functionallity.
+- Rokoko Studio 1.18.0b
 
 ## Features
 - Live stream data:
